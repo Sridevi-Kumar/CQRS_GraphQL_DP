@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\graphql\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\graphql\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\graphql\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\graphql\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\application\\validators\\createplancommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\application\\validators\\createplancommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\application\\validators\\addsteptoplancommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\application\\validators\\addsteptoplancommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\application\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\application\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\application\\commands\\addsteptoplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\application\\commands\\addsteptoplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\application\\commands\\createplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\application\\commands\\createplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\application\\queries\\getplanwithstepsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\application\\queries\\getplanwithstepsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\infrastructure\\configurations\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\infrastructure\\configurations\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\infrastructure\\configurations\\stepconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\infrastructure\\configurations\\stepconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\infrastructure\\repositories\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\infrastructure\\repositories\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\domain\\interfaces\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\domain\\interfaces\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\domain\\entities\\step.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\domain\\entities\\step.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|c:\\devi\\int preparation\\horizon_codingchallenge\\horizon_codingchallenge\\src\\domain\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA77AE4-34B9-41E9-8843-CBAAAD6D1453}|Horizon_CodingChallenge\\Horizon_CodingChallenge.csproj|solutionrelative:horizon_codingchallenge\\src\\domain\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\GraphQL\\Subscription.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\GraphQL\\Subscription.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\GraphQL\\Subscription.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\GraphQL\\Subscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:37:33.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Query.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\GraphQL\\Query.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\GraphQL\\Query.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\GraphQL\\Query.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\GraphQL\\Query.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:35:05.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\Program.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\Program.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\Program.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:32:25.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreatePlanCommand.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Commands\\CreatePlanCommand.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Application\\Commands\\CreatePlanCommand.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Commands\\CreatePlanCommand.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Application\\Commands\\CreatePlanCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:31:57.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetPlanWithStepsQuery.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Queries\\GetPlanWithStepsQuery.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Application\\Queries\\GetPlanWithStepsQuery.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Queries\\GetPlanWithStepsQuery.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Application\\Queries\\GetPlanWithStepsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:31:30.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Infrastructure\\Persistence\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:29:49.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddStepToPlanCommand.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Commands\\AddStepToPlanCommand.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Application\\Commands\\AddStepToPlanCommand.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Commands\\AddStepToPlanCommand.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Application\\Commands\\AddStepToPlanCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T06:46:48.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddStepToPlanCommandValidator.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Validators\\AddStepToPlanCommandValidator.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Application\\Validators\\AddStepToPlanCommandValidator.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Validators\\AddStepToPlanCommandValidator.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Application\\Validators\\AddStepToPlanCommandValidator.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T06:08:37.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreatePlanCommandValidator.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Validators\\CreatePlanCommandValidator.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Application\\Validators\\CreatePlanCommandValidator.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Validators\\CreatePlanCommandValidator.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Application\\Validators\\CreatePlanCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T05:56:16.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Application\\Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Application\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Application\\Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T07:41:36.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlanConfiguration.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\PlanConfiguration.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\PlanConfiguration.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\PlanConfiguration.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\PlanConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:30:05.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StepConfiguration.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\StepConfiguration.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\StepConfiguration.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\StepConfiguration.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Infrastructure\\Configurations\\StepConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:30:12.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Step.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Domain\\Entities\\Step.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Domain\\Entities\\Step.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Domain\\Entities\\Step.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Domain\\Entities\\Step.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:28:39.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Domain\\Entities\\Plan.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Domain\\Entities\\Plan.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Domain\\Entities\\Plan.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Domain\\Entities\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T08:28:31.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlanRepository.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Repositories\\PlanRepository.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Infrastructure\\Repositories\\PlanRepository.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Infrastructure\\Repositories\\PlanRepository.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Infrastructure\\Repositories\\PlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T06:03:01.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPlanRepository.cs",
+              "DocumentMoniker": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Domain\\Interfaces\\IPlanRepository.cs",
+              "RelativeDocumentMoniker": "Horizon_CodingChallenge\\src\\Domain\\Interfaces\\IPlanRepository.cs",
+              "ToolTip": "C:\\Devi\\Int Preparation\\Horizon_CodingChallenge\\Horizon_CodingChallenge\\src\\Domain\\Interfaces\\IPlanRepository.cs",
+              "RelativeToolTip": "Horizon_CodingChallenge\\src\\Domain\\Interfaces\\IPlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T06:02:21.484Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

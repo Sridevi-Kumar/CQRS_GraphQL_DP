@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Horizon_CodingChallenge.props" />
+</Project>

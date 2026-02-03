@@ -1,0 +1,6 @@
+@Horizon_CodingChallenge_HostAddress = http://localhost:5008
+
+GET {{Horizon_CodingChallenge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
